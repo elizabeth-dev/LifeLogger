@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "945884097664",
+    "project_id": "lifelogger-47f06",
+    "storage_bucket": "lifelogger-47f06.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:945884097664:android:824f8ca07b37f78b3aca65",
+        "android_client_info": {
+          "package_name": "sh.elizabeth.lifelogger"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyB45aJLyAz-t6gJyDTcaSb5sHQWlEtRkU4"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
